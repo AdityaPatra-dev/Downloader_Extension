@@ -21,3 +21,4 @@
 ### 4. Contact
 For questions regarding this privacy policy or the extension:
 - GitHub: [https://github.com/AdityaPatra-dev/Downloader_Extension](https://github.com/AdityaPatra-dev/Downloader_Extension)
+
