@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Universal Media & File Downloader",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sniff and download streams, videos, audio, high-res image galleries, documents, and archives from any website (excluding YouTube per store policy).",
   "icons": {
     "16": "icons/icon16.png",
